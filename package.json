@@ -4,9 +4,9 @@
   "description": "TidyFactor Marketing — AI Direct-Response Marketing, Pillar-Cluster SEO, GEO & Multi-Channel Growth Engine with Contextual Decision Layer (CDL)",
   "main": "SKILL.md",
   "bin": {
-    "tidyfactor-marketing": "./bin/create-kit.js",
-    "add-skill": "./bin/add-skill.js",
-    "remove-skill": "./bin/remove-skill.js"
+    "tidyfactor-marketing": "bin/create-kit.js",
+    "add-skill": "bin/add-skill.js",
+    "remove-skill": "bin/remove-skill.js"
   },
   "scripts": {
     "validate": "python tools/validate_skill.py",
